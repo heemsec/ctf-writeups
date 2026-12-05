@@ -26,7 +26,7 @@ If you are following a course, workshop, walkthrough or other educational activi
 please inform the instructor about the rules as well and encourage them to
 contribute to the OverTheWire community so we can keep these games free!
 
-The password you are looking for is: 6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR
+The password you are looking for is: <redacted>
 
 
       Level 1 > Level 2
@@ -48,7 +48,7 @@ bandit1@bandit.labs.overthewire.org's password:
 bandit1@bandit:~$ ls
 -
 bandit1@bandit:~$ cat ./-
-PK8fYLZg2hnHSz83plBL1iEPKdD3QToB
+<redacted>
 
 
       Level 2 > Level 3
@@ -70,7 +70,7 @@ bandit2@bandit.labs.overthewire.org's password:
 bandit2@bandit:~$ ls
 --spaces in this filename--
 bandit2@bandit:~$ cat "./--spaces in this filename--"
-7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME
+<redacted>
 
 
       Level 3 > Level 4
@@ -96,7 +96,7 @@ bandit3@bandit:~/inhere$ find
 .
 ./...Hiding-From-You
 bandit3@bandit:~/inhere$ cat "./...Hiding-From-You"
-xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq
+<redacted>
 
 
       Level 4 > Level 5
@@ -132,7 +132,7 @@ bandit4@bandit:~/inhere$ file ./*
 ./-file08: data
 ./-file09: Motorola S-Record; binary data in text format
 bandit4@bandit:~/inhere$ cat ./-file07
-6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG
+<redacted>
 
 
       Level 5 > Level 6
@@ -161,7 +161,7 @@ maybehere02  maybehere05  maybehere08  maybehere11  maybehere14  maybehere17
 bandit5@bandit:~/inhere$ find . -type f -size 1033c -not -executable -exec file {} + | grep ASCII
 ./maybehere07/.file2: ASCII text, with very long lines (1000)
 bandit5@bandit:~/inhere$ cat ./maybehere07/.file2
-pXa26xhMWaC2SvDotA4r9EgZkulOeSBW
+<redacted>
 
 
         Level 6 > Level 7
@@ -326,7 +326,7 @@ find: ‘/tmp’: Permission denied
 bandit6@bandit:~$ find / -type f -user bandit7 -group bandit6 -size 33c 2> /dev/null
 /var/lib/dpkg/info/bandit7.password
 bandit6@bandit:~$ cat /var/lib/dpkg/info/bandit7.password
-Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3
+<redacted>
 
 
         Level 7 > Level 8
@@ -350,7 +350,7 @@ data.txt
 bandit7@bandit:~$ du -b data.txt
 4184396 data.txt
 bandit7@bandit:~$ cat data.txt | grep millionth
-millionth       VR1ljMayciFxbnUokuQmJFw6QC9VKtub
+millionth       <redacted>
 
 
       Level 8 > Level 9
@@ -372,7 +372,7 @@ bandit8@bandit.labs.overthewire.org's password:
 bandit8@bandit:~$ ls
 data.txt
 bandit8@bandit:~$ sort data.txt | uniq -u
-EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl
+<redacted>
 
 
       Level 9 > Level 10

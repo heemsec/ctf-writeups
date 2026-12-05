@@ -1,0 +1,17 @@
+# Local environment and secrets
+.env*
+
+# OS metadata
+.DS_Store
+
+# Editors and IDEs
+.idea/
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
